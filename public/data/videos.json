@@ -1,0 +1,130 @@
+[
+  {
+    "id": "inst-1",
+    "title": "Institute Portal Overview",
+    "category": "Institute Portal Videos",
+    "module": "Getting Started",
+    "videoUrl": "https://drive.google.com/file/d/15pw6LxcF_a0TNTCmnizJpCBAtK11qejD/preview",
+    "summary": "The Institute Portal is the main admin dashboard used to manage the entire institute in one place.\n\n👉 Core purpose:\nManage students, faculty, classes, exams, fees, and communication efficiently.\n\nKey sections (quick view):\n• Dashboard → Quick stats and actions\n• Users → Add/manage students & faculty\n• Class Info → Create classes, courses, sections\n• Subjects → Manage subjects, chapters, topics\n• Classroom → Schedule classes & share study notes\n• Lesson Plans → Create materials, AI PPTs, and manage lessons\n• Question Bank → Store and organize questions\n• Exams → Create, schedule, and manage exams\n• Reports → Attendance, section performance\n• Fee Management → Track payments and reports\n• Communication → Send notifications and messages\n• Renewal & Coupons → Manage subscriptions"
+  },
+  {
+    "id": "inst-2",
+    "title": "Subject Management",
+    "category": "Institute Portal Videos",
+    "module": "Administration",
+    "videoUrl": "https://drive.google.com/file/d/1vYOhzu4EA47Y4kQYlgZ6JZzm9O44qZH_/preview",
+    "summary": "The Subject Management section is used to organize all academic content in a structured way.\n\n👉 What it does:\n• Add and manage subjects\n• Create chapters under each subject\n• Define topics within chapters\n• Link subjects with courses\n\n👉 Purpose:\nEnsures all study content is well-structured and easy to manage across the institute."
+  },
+  {
+    "id": "inst-3",
+    "title": "Question Bank",
+    "category": "Institute Portal Videos",
+    "module": "Academic Content",
+    "videoUrl": "https://drive.google.com/file/d/1jJRzA-bJgbT5Srzi4_pKOlpLTFXnVMVI/preview",
+    "summary": "The Question Bank is used to store, organize, and manage questions for different subjects.\n\n👉 What it includes:\n• Question Bank Management → Add and view questions for each subject\n• Directory → Organize questions by subjects and chapters\n\n👉 Purpose:\nHelps in easy exam creation by reusing and managing questions efficiently."
+  },
+  {
+    "id": "fac-3",
+    "title": "Question Bank",
+    "category": "Faculty Portal Videos",
+    "module": "Academic Content",
+    "videoUrl": "https://drive.google.com/file/d/1jJRzA-bJgbT5Srzi4_pKOlpLTFXnVMVI/preview",
+    "summary": "The Question Bank is used to store, organize, and manage questions for different subjects.\n\n👉 What it includes:\n• Question Bank Management → Add and view questions for each subject\n• Directory → Organize questions by subjects and chapters\n\n👉 Purpose:\nHelps in easy exam creation by reusing and managing questions efficiently."
+  },
+  {
+    "id": "inst-4",
+    "title": "Import Data",
+    "category": "Institute Portal Videos",
+    "module": "Administration",
+    "videoUrl": "https://drive.google.com/file/d/1q0hEuWTL3zdpVHYSriJXh9MycYM0iulK/preview",
+    "summary": "Importing data allows you to bulk upload students or faculty using an Excel file, reducing manual work.\n\n👉 Steps:\n1. Create Class, Course, and Section\n2. Collect Class ID and Section ID\n3. Download the Excel template\n4. Fill required details (use correct IDs)\n5. Upload the file via Users → Import\n\n👉 Important:\n• Use the given template only\n• Enter correct IDs to avoid errors\n• Verify data before uploading"
+  },
+  {
+    "id": "fac-1",
+    "title": "Faculty Portal Overview",
+    "category": "Faculty Portal Videos",
+    "module": "Getting Started",
+    "videoUrl": "https://drive.google.com/file/d/15rGjfzddELaTLdjOWLYrgJmI8QMO_F4F/preview",
+    "summary": "The Faculty Portal helps teachers manage classes, content, exams, and student performance from one place.\n\n👉 Core purpose:\nEnable faculty to teach, track, and manage academic activities efficiently.\n\n👉 Key sections (quick view):\n• Dashboard → Quick actions + daily schedule & recent activity\n• My Sections → View assigned sections, assign lesson plans & notes\n• Classroom → Manage schedule, live assessments, and study notes\n• Lessons → Create lesson materials, lesson plans, and access libraries\n• Question Bank → Add and manage questions by subject\n• Exams → Create exams (AI/manual) and set instructions\n• Reports → Attendance, section performance, chapter analytics\n• Notifications & Messages → Communication with students/admin"
+  },
+  {
+    "id": "inst-6",
+    "title": "Create Assignment Exam",
+    "category": "Institute Portal Videos",
+    "module": "Assessments",
+    "videoUrl": "https://drive.google.com/file/d/1wuJjUIzSvboq2DXzCPTcj1Jr3uLO8Us_/preview",
+    "summary": "👉 Before creating:\nYou must create exam instructions first\n\nTwo ways to create an exam:\n1. AI-Generated Exam\n2. Manual Exam (Assignment Upload)\n\n👉 Purpose:\nTo create exams either using AI-generated questions or your own uploaded questions."
+  },
+  {
+    "id": "fac-6",
+    "title": "Create Assignment Exam",
+    "category": "Faculty Portal Videos",
+    "module": "Assessments",
+    "videoUrl": "https://drive.google.com/file/d/1wuJjUIzSvboq2DXzCPTcj1Jr3uLO8Us_/preview",
+    "summary": "👉 Before creating:\nYou must create exam instructions first\n\nTwo ways to create an exam:\n1. AI-Generated Exam\n2. Manual Exam (Assignment Upload)\n\n👉 Purpose:\nTo create exams either using AI-generated questions or your own uploaded questions."
+  },
+  {
+    "id": "fac-7",
+    "title": "Create Live Assessment",
+    "category": "Faculty Portal Videos",
+    "module": "Assessments",
+    "videoUrl": "https://drive.google.com/file/d/1MbH3QXN_yML_k73IwP6HCe4iez6Fb86U/preview",
+    "summary": "👉 Purpose:\n• Conduct real-time tests during class\n• Instantly evaluate student understanding\n• Can be used as class test or quick quiz"
+  },
+  {
+    "id": "fac-8",
+    "title": "Create LMS Exam",
+    "category": "Faculty Portal Videos",
+    "module": "Assessments",
+    "videoUrl": "https://drive.google.com/file/d/1KoixJW62TLW0lTbLT7DYZt7krSWeUg26/preview",
+    "summary": "👉 Purpose:\n• Conduct online exams efficiently\n• Automatically evaluate and generate reports\n• Save time compared to manual exams"
+  },
+  {
+    "id": "inst-5",
+    "title": "Communication",
+    "category": "Institute Portal Videos",
+    "module": "Administration",
+    "videoUrl": "https://drive.google.com/file/d/1zSHkKdwaay2utZKwPf2b34MPg9RW0WqN/preview",
+    "summary": "📢 Main Features:\n\n1. Notifications\nSend announcements to specific sections or users. Users receive updates about exams, classes, and assignments. Helps users stay updated without checking manually.\n\n2. Messages\nDirect communication between Admin ↔ Faculty and Faculty ↔ Students.\nIncludes: Inbox, Sent messages, Compose new message. Supports attachments and structured communication.\n\n👉 Purpose:\nEnsure fast and clear communication inside the platform, reduce manual effort using notifications and messaging, and keep all users informed and connected."
+  },
+  {
+    "id": "stu-1",
+    "title": "Student Portal Overview",
+    "category": "Student Portal Videos",
+    "module": "Getting Started",
+    "videoUrl": "https://drive.google.com/file/d/1Q9gFOhXFeZtWFjPpsdgpszkwoTdArCq2/preview",
+    "summary": "The Student Portal is where students access their learning, exams, and performance insights in one place.\n\n👉 Core purpose:\nHelp students learn, track progress, and stay updated with academic activities.\n\n👉 Key sections (quick view):\n• Dashboard → View live classes, live exams, subjects, and test series\n• Academic Schedule → Daily schedule with access to notes, lesson plans, and results\n• Programs → View assigned programs for their section\n• Analysis → Detailed performance insights (Subject-wise performance, Exam-wise results, Study history & time analysis)\n• Notifications & Messages → Communicate with faculty/admin"
+  },
+  {
+    "id": "fac-9",
+    "title": "Create a Class",
+    "category": "Faculty Portal Videos",
+    "module": "Classroom",
+    "videoUrl": "https://drive.google.com/file/d/1APPqG7a2qNsb_ekk7N9bcDc038aCj4qi/preview",
+    "summary": "👉 Purpose:\n• Central place for learning and tracking performance\n• Helps students improve through insights and analysis\n• Schedule and manage daily teaching sessions\n• Keep students informed about class timings and topics"
+  },
+  {
+    "id": "fac-10",
+    "title": "Adding Content",
+    "category": "Faculty Portal Videos",
+    "module": "Classroom",
+    "videoUrl": "https://drive.google.com/file/d/1Lwxxbbt2RfSv4h6uDocn6dPABePrRK8f/preview",
+    "summary": "👉 Purpose:\n• Provide students with learning materials\n• Support self-study and revision"
+  },
+  {
+    "id": "inst-7",
+    "title": "Lesson Plan",
+    "category": "Institute Portal Videos",
+    "module": "Classroom",
+    "videoUrl": "https://drive.google.com/file/d/1CvgZJ_ZoJXbNZlZFXQ_J2WnpXrFCZ_dM/preview",
+    "summary": "👉 Purpose:\n• Deliver structured and organized teaching\n• Make content reusable and easy to access"
+  },
+  {
+    "id": "fac-11",
+    "title": "Lesson Plan",
+    "category": "Faculty Portal Videos",
+    "module": "Classroom",
+    "videoUrl": "https://drive.google.com/file/d/1CvgZJ_ZoJXbNZlZFXQ_J2WnpXrFCZ_dM/preview",
+    "summary": "👉 Purpose:\n• Deliver structured and organized teaching\n• Make content reusable and easy to access"
+  }
+]
